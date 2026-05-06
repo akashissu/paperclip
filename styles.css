@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.property-listing {
+    display: grid;
+    gap: 20px;
+    padding: 30px;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+}
+
+.property-card {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease-in-out;
+}
+
+.property-card img {
+    width: 100%;
+    height: auto;
+}
+
+.property-details {
+    padding: 20px;
+    background-color: #f8f8f8;
+}
+
+.property-card:hover {
+    transform: translateY(-5px);
+}
+
+.property-details h2 {
+    margin: 0 0 10px 0;
+}
+
+.property-details p {
+    margin: 5px 0;
+}
