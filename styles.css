@@ -1,0 +1,68 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f8f9fa;
+}
+
+.app-header {
+    background-color: #28a745;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
+
+.special-offers, .category-filters {
+    padding: 20px;
+    text-align: center;
+}
+
+.offer-card {
+    background-color: #ffebcd;
+    margin: 10px auto;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    max-width: 400px;
+}
+
+.category-filters select {
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+
+.restaurant-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+}
+
+.restaurant-card {
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    border-radius: 8px;
+    margin: 10px;
+    width: 250px;
+    overflow: hidden;
+    text-align: center;
+}
+
+.restaurant-card img {
+    width: 100%;
+    height: auto;
+}
+
+.restaurant-card button {
+    background-color: #007bff;
+    color: white;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.restaurant-card button:hover {
+    background-color: #0056b3;
+}
