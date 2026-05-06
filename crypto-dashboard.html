@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crypto Trading Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="charts.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <aside class="sidebar">
+        <nav>
+            <ul>
+                <li><a href="#">Wallet</a></li>
+                <li><a href="#">Markets</a></li>
+                <li><a href="#">Watchlist</a></li>
+                <li><a href="#">Alerts</a></li>
+            </ul>
+        </nav>
+    </aside>
+    <main class="main-content">
+        <header class="top-nav">
+            <div class="wallet-balance">Balance: $5000</div>
+            <div class="notification-icon">🔔</div>
+            <div class="profile-menu">Profile</div>
+        </header>
+        <section class="market-overview">
+            <div class="card">Bitcoin: $50,000</div>
+            <div class="card">Ethereum: $4,000</div>
+        </section>
+        <section class="charts">
+            <canvas id="priceChart"></canvas>
+        </section>
+        <section class="transaction-history">
+            <h2>Transaction History</h2>
+            <ul>
+                <li>Buy BTC - $1000</li>
+                <li>Sell ETH - $500</li>
+            </ul>
+        </section>
+        <section class="portfolio-breakdown">
+            <h2>Portfolio</h2>
+            <canvas id="portfolioChart"></canvas>
+        </section>
+        <section class="news-panel">
+            <h2>Crypto News</h2>
+            <p>Latest news will be displayed here.</p>
+        </section>
+    </main>
+</body>
+</html>
